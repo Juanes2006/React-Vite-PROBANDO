@@ -2,10 +2,11 @@ import { useState, useEffect } from "react";
 import "./Carousel.css";
 
 const imagenes = [
-  "src/assets/laptop.jpeg",
-  "src/assets/mouse.webp",
-  "src/assets/monitor.jpeg"
+  "/laptop.jpeg",
+  "/mouse.webp",
+  "/monitor.jpeg"
 ];
+
 export default function Carousel() {
   const [index, setIndex] = useState(0);
 

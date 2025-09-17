@@ -3,9 +3,9 @@ import CardProducto from "../Components/CardProducto";
 import "./Pages.css";
 
 const productos = [
-  { id: 1, nombre: "Laptop", precio: 2500, imagen: "src/assets/laptop.jpeg", categoria: "tecnologia" },
-  { id: 2, nombre: "Mouse", precio: 50, imagen: "src/assets/mouse.webp", categoria: "tecnologia" },
-  { id: 3, nombre: "Monitor", precio: 700, imagen: "src/assets/monitor.jpeg", categoria: "tecnologia" },
+  { id: 1, nombre: "Laptop", precio: 2500, imagen: "/laptop.jpeg", categoria: "tecnologia" },
+  { id: 2, nombre: "Mouse", precio: 50, imagen: "/mouse.webp", categoria: "tecnologia" },
+  { id: 3, nombre: "Monitor", precio: 700, imagen: "/monitor.jpeg", categoria: "tecnologia" },
 ];
 
 export default function Productos() {
