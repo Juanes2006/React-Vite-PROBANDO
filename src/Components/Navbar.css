@@ -1,0 +1,47 @@
+.navbar {
+    background-color: #1e3a8a;
+    /* Azul oscuro principal */
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+    color: #facc15;
+    /* Amarillo coherente con links */
+}
+
+.navbar-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s, border-bottom 0.3s;
+    padding-bottom: 2px;
+}
+
+.navbar-links a:hover {
+    color: #facc15;
+    /* Amarillo para hover */
+}
+
+.navbar-links .active {
+    border-bottom: 2px solid #facc15;
+    color: #facc15;
+}
